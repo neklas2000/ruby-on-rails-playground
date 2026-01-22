@@ -34,7 +34,7 @@ gem "image_processing", "~> 1.2"
 
 gem "jsonapi-serializer", "~> 2.0.0"
 
-gem "bcrypt", "~> 3.1.7"
+gem "bcrypt", "~> 3.1.21"
 
 # Use Rack CORS for handling Cross-Origin Resource Sharing (CORS), making cross-origin Ajax possible
 # gem "rack-cors"
