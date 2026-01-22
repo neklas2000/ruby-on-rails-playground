@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  sequence_number: 1
+  report_date: 2025-12-16
+  deliverables: MyText
+  hazards: MyText
+  objectives: MyText
+  other: MyText
+
+two:
+  sequence_number: 1
+  report_date: 2025-12-16
+  deliverables: MyText
+  hazards: MyText
+  objectives: MyText
+  other: MyText

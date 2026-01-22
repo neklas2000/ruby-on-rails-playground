@@ -1,0 +1,11 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  parent_activity: one
+  child_activity: one
+  connection_type: MyString
+
+two:
+  parent_activity: two
+  child_activity: two
+  connection_type: MyString

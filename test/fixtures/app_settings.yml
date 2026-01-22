@@ -1,0 +1,29 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  language: MyString
+  color_mode: MyString
+  date_format: MyString
+  time_format: MyString
+  primary_action_position: MyString
+  snackbar_position: MyString
+  project_invitation: false
+  project_changes: false
+  new_project_report: false
+  new_project_report_attach_pdf: false
+  latest_project_report_changes: false
+  latest_project_report_changes_attach_pdf: false
+
+two:
+  language: MyString
+  color_mode: MyString
+  date_format: MyString
+  time_format: MyString
+  primary_action_position: MyString
+  snackbar_position: MyString
+  project_invitation: false
+  project_changes: false
+  new_project_report: false
+  new_project_report_attach_pdf: false
+  latest_project_report_changes: false
+  latest_project_report_changes_attach_pdf: false
